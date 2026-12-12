@@ -1,0 +1,17 @@
+# Rust build artifacts
+/target/
+
+# Cargo lockfile (ignore for libraries)
+# Cargo.lock
+
+# Rustfmt and rust-analyzer backup files
+**/*.rs.bk
+rust-project.json
+
+# Environment and local configuration
+.env
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
